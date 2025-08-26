@@ -1,0 +1,15 @@
+{
+  "name": "my-monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "lambdas"
+  ],
+  "scripts": {
+    "build": "yarn workspaces foreach --all --parallel --topological run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  },
+  "packageManager": "yarn@4.9.4"
+}

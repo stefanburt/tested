@@ -1,0 +1,15 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": ".",
+    "module": "ESNext",
+    "target": "ES2022",
+    "moduleResolution": "Node",
+    "composite": true
+  },
+  "include": ["**/*.ts"],
+  "references": [
+    { "path": "../packages/helpers" }
+  ]
+}
